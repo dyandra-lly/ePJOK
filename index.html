@@ -1544,7 +1544,7 @@
             await new Promise(r => setTimeout(r, 400));
             if (username.toLowerCase() === 'guru' && password === 'guru123') {
               currentUser = { id: 'USR-1', username: 'guru', nama: 'Guru PJOK SMK', role: 'guru', kelas: 'Pengampu Fase E' };
-            } else if (username.toLowerCase() === 'murid' && password === 'murid123') {
+            } else if (username.toLowerCase() === '' && password === '') {
               currentUser = { id: 'USR-2', username: 'murid', nama: 'Siswa Fase E', role: 'murid', kelas: 'X SMK' };
             } else {
               throw new Error('Username atau kata sandi salah. Gunakan guru/guru123 atau murid/murid123.');
