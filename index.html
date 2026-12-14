@@ -1544,7 +1544,7 @@
             await new Promise(r => setTimeout(r, 400));
             if (username.toLowerCase() === 'guru' && password === 'guru123') {
               currentUser = { id: 'USR-1', username: 'guru', nama: 'Guru PJOK SMK', role: 'guru', kelas: 'Pengampu Fase E' };
-            } else if (username.toLowerCase() === '' && password === '') {
+            } else if (username.toLowerCase() === 'murid' && password === 'murid123') {
               currentUser = { id: 'USR-2', username: 'murid', nama: 'Siswa Fase E', role: 'murid', kelas: 'X SMK' };
             } else {
               throw new Error('Username atau kata sandi salah. Gunakan guru/guru123 atau murid/murid123.');
@@ -2670,8 +2670,8 @@
         // Modal Login
         document.getElementById('btnCloseLoginModal')?.addEventListener('click', () => document.getElementById('loginModal').classList.add('hidden'));
         document.getElementById('rolePresetMurid')?.addEventListener('click', () => {
-          document.getElementById('loginUsername').value = 'murid';
-          document.getElementById('loginPassword').value = 'murid123';
+          document.getElementById('loginUsername').value = '';
+          document.getElementById('loginPassword').value = '';
           document.getElementById('rolePresetMurid').className = 'py-2 rounded-xl bg-sky-600 text-white font-display font-bold text-xs cursor-pointer transition';
           document.getElementById('rolePresetGuru').className = 'py-2 rounded-xl text-slate-400 hover:text-white font-display font-bold text-xs cursor-pointer transition';
         });
