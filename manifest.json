@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "ePJOK SMK • Aktivitas Gerak Berirama",
+  "short_name": "ePJOK SMK",
+  "description": "Modul ajar digital responsif PJOK SMK Fase E untuk materi Aktivitas Gerak Berirama, simulator 9:16, metronome BPM, LKPD koreografi, dan evaluasi CBT.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#07101f",
+  "background_color": "#07101f",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
