@@ -2670,8 +2670,8 @@
         // Modal Login
         document.getElementById('btnCloseLoginModal')?.addEventListener('click', () => document.getElementById('loginModal').classList.add('hidden'));
         document.getElementById('rolePresetMurid')?.addEventListener('click', () => {
-          document.getElementById('loginUsername').value = '';
-          document.getElementById('loginPassword').value = '';
+          document.getElementById('loginUsername').value = 'murid';
+          document.getElementById('loginPassword').value = 'murid123';
           document.getElementById('rolePresetMurid').className = 'py-2 rounded-xl bg-sky-600 text-white font-display font-bold text-xs cursor-pointer transition';
           document.getElementById('rolePresetGuru').className = 'py-2 rounded-xl text-slate-400 hover:text-white font-display font-bold text-xs cursor-pointer transition';
         });
